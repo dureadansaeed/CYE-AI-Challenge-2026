@@ -1,0 +1,7 @@
+pandas
+numpy
+scikit-learn>=1.4
+matplotlib
+joblib
+streamlit>=1.30
+altair>=5

@@ -1,0 +1,7 @@
+Model,Features,OOF AUC,OOF Macro F1,Threshold,Time (s)
+HGB raw features,25,0.8976,0.7812,0.305,14.2
+HGB + clinical FE,51,0.8999,0.7857,0.365,18.1
+HGB + FE − noise,49,0.8998,0.7876,0.385,10.3
+HGB 3-seed,49,0.9026,0.7902,0.325,35.9
+Spline-LR 3-seed,49,0.8866,0.7743,0.305,8.1
+Blend 0.6 HGB + 0.4 LR,49,0.902,0.7891,0.345,0.0
